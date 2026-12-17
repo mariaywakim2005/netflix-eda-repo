@@ -64,3 +64,8 @@ def test_count_by_type_missing_column_raises():
 def test_add_year_added_missing_column_raises():
     with pytest.raises(KeyError):
         add_year_added(pd.DataFrame({"x": [1]}))
+
+
+def test_fill_missing_country_leaves_no_missing_values(sample_df):
+    result = fill_missing_country(sample_df)
+    assert result["country"].isna().sum() == 0
