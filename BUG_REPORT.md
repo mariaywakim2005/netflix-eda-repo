@@ -10,6 +10,4 @@
 
 **Actual result:** Missing values stay empty.
 
-**Evidence:** `before.txt` (failing tests) and `after.txt` (passing tests).
-
 **Impact:** Charts grouped by country would silently drop these titles.
